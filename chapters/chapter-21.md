@@ -19,7 +19,7 @@ fn main() {
 
 ## 21.2 From Single-Threaded to Multithreaded Server
 
-A serial accept/handle loop delays other clients behind a slow request. Creating unlimited OS threads per client risks resource exhaustion. A bounded worker pool uses a fixed number of workers and a queue; clients are accepted by the main thread, tasks transferred to workers. With std mpsc, a shared receiver can be protected by Arc<Mutex<Receiver<Job>>>; release its lock before executing a job. Bounded queues create backpressure and worker panics require a policy. This demo submits pure jobs rather than live sockets.
+A serial accept/handle loop delays other clients behind a slow request. Creating unlimited OS threads per client risks resource exhaustion. A bounded worker pool uses a fixed number of workers and a queue; clients are accepted by the main thread, tasks transferred to workers. With std mpsc, a shared receiver can be protected by Arc&lt;Mutex&lt;Receiver&lt;Job&gt;&gt;&gt;; release its lock before executing a job. Bounded queues create backpressure and worker panics require a policy. This demo submits pure jobs rather than live sockets.
 
 ![Bounded worker pool](../images/thread-pool.svg)
 
@@ -49,7 +49,7 @@ fn main() {
 
 ## 21.3 Graceful Shutdown and Cleanup
 
-A worker pool must stop accepting new work, close its job sender(s), drain queued jobs according to its policy, and join workers. Otherwise workers can wait forever on recv. A Drop implementation can take an Option<Sender<Job>> and drop it before draining JoinHandles. Do not join while still holding a live sender or a lock needed by workers. Decide how to handle panics and long-running jobs; graceful shutdown cannot guarantee completion of unbounded work. Add socket timeouts and cancellation mechanisms in real services.
+A worker pool must stop accepting new work, close its job sender(s), drain queued jobs according to its policy, and join workers. Otherwise workers can wait forever on recv. A Drop implementation can take an Option&lt;Sender&lt;Job&gt;&gt; and drop it before draining JoinHandles. Do not join while still holding a live sender or a lock needed by workers. Decide how to handle panics and long-running jobs; graceful shutdown cannot guarantee completion of unbounded work. Add socket timeouts and cancellation mechanisms in real services.
 
 ```rust
 use std::{sync::mpsc, thread};

@@ -63,7 +63,7 @@ async fn main() {
 
 ## 17.5 A Closer Look at the Traits for Async
 
-Future::poll takes Pin<&mut Self> and a Context containing a Waker, returning Poll::Ready(output) or Poll::Pending. If pending, the computation arranges to wake the task when progress may be possible. Pin restricts moving a pinned value when its type is not Unpin; this matters for state machines holding internal references across suspension. Waking requests another poll; it is not itself the result. Async functions compile into state machines storing live values across await points.
+Future::poll takes Pin&lt;&mut Self&gt; and a Context containing a Waker, returning Poll::Ready(output) or Poll::Pending. If pending, the computation arranges to wake the task when progress may be possible. Pin restricts moving a pinned value when its type is not Unpin; this matters for state machines holding internal references across suspension. Waking requests another poll; it is not itself the result. Async functions compile into state machines storing live values across await points.
 
 ```rust
 use std::{future::Future, pin::Pin, task::{Context, Poll}};

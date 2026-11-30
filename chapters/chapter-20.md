@@ -49,7 +49,7 @@ fn main() {
 
 ## 20.4 Advanced Functions and Closures
 
-Function pointers have type fn(A) -> B and can accept functions or noncapturing closures. Capturing closures need their own concrete type or a callable trait abstraction. Return impl Fn to hide one concrete closure type; use Box<dyn Fn> for dynamically chosen closure implementations. Foreign APIs commonly use function pointers with an ABI such as extern "C" and cannot directly accept arbitrary Rust capturing closures.
+Function pointers have type fn(A) -&gt; B and can accept functions or noncapturing closures. Capturing closures need their own concrete type or a callable trait abstraction. Return impl Fn to hide one concrete closure type; use Box&lt;dyn Fn&gt; for dynamically chosen closure implementations. Foreign APIs commonly use function pointers with an ABI such as extern "C" and cannot directly accept arbitrary Rust capturing closures.
 
 ```rust
 fn apply(f: fn(i32) -> i32, x: i32) -> i32 { f(x) }

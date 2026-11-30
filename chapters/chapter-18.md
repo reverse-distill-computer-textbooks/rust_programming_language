@@ -23,7 +23,7 @@ fn main() {
 
 ## 18.2 Using Trait Objects to Abstract over Shared Behavior
 
-A trait object such as &dyn Draw erases the concrete type while retaining access to a dyn-compatible trait's methods. A pointer to a trait object conceptually includes a data pointer and vtable pointer. Method calls use dynamic dispatch; a Vec<Box<dyn Draw>> can contain different implementations. Generics provide static dispatch and generally require a single concrete element type per vector. A trait with generic methods or unrestricted Self returns is generally not dyn-compatible.
+A trait object such as &dyn Draw erases the concrete type while retaining access to a dyn-compatible trait's methods. A pointer to a trait object conceptually includes a data pointer and vtable pointer. Method calls use dynamic dispatch; a Vec&lt;Box&lt;dyn Draw&gt;&gt; can contain different implementations. Generics provide static dispatch and generally require a single concrete element type per vector. A trait with generic methods or unrestricted Self returns is generally not dyn-compatible.
 
 ```rust
 trait Draw { fn draw(&self) -> &'static str; }
@@ -61,7 +61,7 @@ fn main() {
 
    **Answer:** No; use composition and traits.
 
-2. **Why can Vec<Box<dyn Draw>> hold different concrete types?**
+2. **Why can Vec&lt;Box&lt;dyn Draw&gt;&gt; hold different concrete types?**
 
    **Answer:** Each box contains a trait object of a common erased type.
 

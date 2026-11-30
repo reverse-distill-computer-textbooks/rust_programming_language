@@ -35,7 +35,7 @@ fn main() {
 
 ## 16.3 Shared-State Concurrency
 
-Mutex<T> protects access through a lock guard that unlocks on drop. Arc<T> provides thread-safe reference counting for shared ownership; it does not by itself make mutation safe. Arc<Mutex<T>> is a common combination. Avoid holding locks across unnecessary work, and acquire multiple locks in a consistent order to reduce deadlocks. A panic while holding a standard mutex can poison it. Safe Rust prevents data races, not all races or deadlocks.
+Mutex&lt;T&gt; protects access through a lock guard that unlocks on drop. Arc&lt;T&gt; provides thread-safe reference counting for shared ownership; it does not by itself make mutation safe. Arc&lt;Mutex&lt;T&gt;&gt; is a common combination. Avoid holding locks across unnecessary work, and acquire multiple locks in a consistent order to reduce deadlocks. A panic while holding a standard mutex can poison it. Safe Rust prevents data races, not all races or deadlocks.
 
 ```rust
 use std::{sync::{Arc, Mutex}, thread};
@@ -68,7 +68,7 @@ fn main() {
 
 ## Exam practice and answers
 
-1. **Does Arc<T> make every T thread-safe?**
+1. **Does Arc&lt;T&gt; make every T thread-safe?**
 
    **Answer:** No; T must satisfy relevant Send/Sync bounds and mutation still needs coordination.
 

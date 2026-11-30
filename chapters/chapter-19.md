@@ -18,7 +18,7 @@ fn main() {
 
 ## 19.2 Refutability: Whether a Pattern Might Fail to Match
 
-An irrefutable pattern matches every value of its type, e.g. a variable or tuple of variables. A refutable pattern may fail, e.g. Some(x) on Option<T>. Plain let, parameters and for require irrefutable patterns. match can use refutable arms because it covers all possibilities. let-else supports a refutable pattern and requires a diverging else. Do not confuse a compile-time match coverage check with a runtime guard.
+An irrefutable pattern matches every value of its type, e.g. a variable or tuple of variables. A refutable pattern may fail, e.g. Some(x) on Option&lt;T&gt;. Plain let, parameters and for require irrefutable patterns. match can use refutable arms because it covers all possibilities. let-else supports a refutable pattern and requires a diverging else. Do not confuse a compile-time match coverage check with a runtime guard.
 
 ```rust
 fn parse(x: Option<i32>) -> i32 {

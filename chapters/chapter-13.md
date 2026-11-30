@@ -19,7 +19,7 @@ fn main() {
 
 ## 13.2 Processing a Series of Items with Iterators
 
-Iterator::next returns Option<Self::Item>. Iterator adapters such as map and filter are lazy; consumers such as collect, sum and for_each drive them. iter yields shared references, iter_mut mutable references, and into_iter typically consumes owned collections. collect needs a target type, inferred or explicit. filter sees a reference to each item; map receives the item itself. An iterator is a stateful traversal, not necessarily a collection.
+Iterator::next returns Option&lt;Self::Item&gt;. Iterator adapters such as map and filter are lazy; consumers such as collect, sum and for_each drive them. iter yields shared references, iter_mut mutable references, and into_iter typically consumes owned collections. collect needs a target type, inferred or explicit. filter sees a reference to each item; map receives the item itself. An iterator is a stateful traversal, not necessarily a collection.
 
 ```rust
 fn main() {
@@ -68,6 +68,6 @@ fn main() {
 
    **Answer:** No; the body determines callable traits.
 
-3. **How do iter and into_iter differ for Vec<T>?**
+3. **How do iter and into_iter differ for Vec&lt;T&gt;?**
 
    **Answer:** iter borrows elements; into_iter consumes the owned vector.

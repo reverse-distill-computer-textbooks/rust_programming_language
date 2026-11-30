@@ -15,7 +15,7 @@ fn main() {
 
 ## 12.2 Reading a File
 
-fs::read_to_string returns Result<String, io::Error>, and fails if input is not valid UTF-8. fs::read instead reads bytes. A BufReader is preferable for large files when streaming lines; it avoids allocating the entire file. File paths, permission errors and encoding errors are normal failures.
+fs::read_to_string returns Result&lt;String, io::Error&gt;, and fails if input is not valid UTF-8. fs::read instead reads bytes. A BufReader is preferable for large files when streaming lines; it avoids allocating the entire file. File paths, permission errors and encoding errors are normal failures.
 
 ```rust
 fn main() -> std::io::Result<()> {
@@ -63,7 +63,7 @@ fn main() {
 
 ## 12.5 Working with Environment Variables
 
-std::env::var returns Result<String, VarError>; var_os handles platform strings. Define how environment values affect behavior and whether an empty value is meaningful. Pass resolved options into pure logic rather than consulting global environment during every search. Rust 2024 environment mutation functions are unsafe because other threads may access the environment; avoid modifying it in parallel tests.
+std::env::var returns Result&lt;String, VarError&gt;; var_os handles platform strings. Define how environment values affect behavior and whether an empty value is meaningful. Pass resolved options into pure logic rather than consulting global environment during every search. Rust 2024 environment mutation functions are unsafe because other threads may access the environment; avoid modifying it in parallel tests.
 
 ```rust
 fn main() {

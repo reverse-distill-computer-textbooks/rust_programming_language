@@ -4,7 +4,7 @@
 
 ## 8.1 Storing Lists of Values with Vectors
 
-Vec<T> owns a growable contiguous buffer. Length counts initialized elements; capacity counts elements that fit without reallocating. push can invalidate element addresses, so a live reference into the vector conflicts with mutation. Indexing panics when invalid, while get returns Option<&T>. Iterating over &v borrows, &mut v permits modifying elements, and v consumes the vector. All elements share one type; use an enum for different payloads.
+Vec&lt;T&gt; owns a growable contiguous buffer. Length counts initialized elements; capacity counts elements that fit without reallocating. push can invalidate element addresses, so a live reference into the vector conflicts with mutation. Indexing panics when invalid, while get returns Option&lt;&T&gt;. Iterating over &v borrows, &mut v permits modifying elements, and v consumes the vector. All elements share one type; use an enum for different payloads.
 
 ```rust
 fn main() {
@@ -32,7 +32,7 @@ fn main() {
 
 ## 8.3 Storing Keys with Associated Values in Hash Maps
 
-HashMap<K,V> associates unique keys with values using hashing and equality. Lookup is expected constant time under usual assumptions; traversal order is unspecified. Inserting owned non-Copy keys or values moves them into the map. Inserting an existing key replaces its value. entry allows conditional initialization and mutation in one lookup. Borrowed key lookup often avoids allocation. Hash and Eq implementations must agree.
+HashMap&lt;K,V&gt; associates unique keys with values using hashing and equality. Lookup is expected constant time under usual assumptions; traversal order is unspecified. Inserting owned non-Copy keys or values moves them into the map. Inserting an existing key replaces its value. entry allows conditional initialization and mutation in one lookup. Borrowed key lookup often avoids allocation. Hash and Eq implementations must agree.
 
 ```rust
 use std::collections::HashMap;

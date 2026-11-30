@@ -16,7 +16,7 @@ fn main() {
 
 ## 9.2 Recoverable Errors with Result
 
-Result<T,E> contains either Ok(T) or Err(E). match can handle specific errors; unwrap and expect panic on Err. The ? operator extracts Ok and returns early on Err, converting the error through From when applicable. Option's ? analogously propagates None in compatible functions. The operator does not swallow errors. Preserve meaningful failure context across API boundaries.
+Result&lt;T,E&gt; contains either Ok(T) or Err(E). match can handle specific errors; unwrap and expect panic on Err. The ? operator extracts Ok and returns early on Err, converting the error through From when applicable. Option's ? analogously propagates None in compatible functions. The operator does not swallow errors. Preserve meaningful failure context across API boundaries.
 
 ```rust
 fn read_number(s: &str) -> Result<u32, std::num::ParseIntError> {

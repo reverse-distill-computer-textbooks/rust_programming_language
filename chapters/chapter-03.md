@@ -34,7 +34,7 @@ fn main() {
 
 ## 3.3 Functions
 
-Parameters require type annotations; return types follow ->. Expressions produce values; statements ordinarily do not produce a usable value. A block's last expression without a semicolon is its result. Adding a semicolon changes that result to unit (). return exits early. Rust has no general implicit numeric conversions.
+Parameters require type annotations; return types follow -&gt;. Expressions produce values; statements ordinarily do not produce a usable value. A block's last expression without a semicolon is its result. Adding a semicolon changes that result to unit (). return exits early. Rust has no general implicit numeric conversions.
 
 ```rust
 fn clamp_low(x: i32) -> i32 {

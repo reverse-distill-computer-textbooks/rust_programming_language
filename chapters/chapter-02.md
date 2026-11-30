@@ -4,7 +4,7 @@
 
 ## 2.1 Input and parsing
 
-An interactive program can be modeled as a state machine: read input, parse, compare, repeat or finish. stdin().read_line appends to &mut String and returns Result<usize> (bytes read). EOF is Ok(0). trim strips whitespace and parse::<u32> validates a numeric guess. Shadowing may change a binding's type; mutation cannot. Use a fresh buffer each iteration and handle bad input deliberately.
+An interactive program can be modeled as a state machine: read input, parse, compare, repeat or finish. stdin().read_line appends to &mut String and returns Result&lt;usize&gt; (bytes read). EOF is Ok(0). trim strips whitespace and parse::&lt;u32&gt; validates a numeric guess. Shadowing may change a binding's type; mutation cannot. Use a fresh buffer each iteration and handle bad input deliberately.
 
 ```rust,ignore
 use std::io;

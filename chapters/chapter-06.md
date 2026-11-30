@@ -4,7 +4,7 @@
 
 ## 6.1 Defining an Enum
 
-An enum is a sum type: exactly one variant is active. Variants can carry different shapes, preventing impossible combinations of nullable fields or magic integers. Option<T> contains Some(T) or None, so absence is explicit. Enums support methods and traits. Do not assume a particular memory layout without an appropriate representation guarantee.
+An enum is a sum type: exactly one variant is active. Variants can carry different shapes, preventing impossible combinations of nullable fields or magic integers. Option&lt;T&gt; contains Some(T) or None, so absence is explicit. Enums support methods and traits. Do not assume a particular memory layout without an appropriate representation guarantee.
 
 ```rust
 enum Command { Stop, Move { dx: i32, dy: i32 }, Text(String) }
@@ -52,7 +52,7 @@ fn main() {
 
 ## Exam practice and answers
 
-1. **Why is Option<i32> not i32?**
+1. **Why is Option&lt;i32&gt; not i32?**
 
    **Answer:** It includes a None state.
 

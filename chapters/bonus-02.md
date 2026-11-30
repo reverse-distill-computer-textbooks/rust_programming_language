@@ -16,7 +16,7 @@ fn main() {
     assert_eq!(-1_i8 as u8, 255);
     assert_eq!(300.0_f32 as u8, 255);
     assert_eq!(f32::NAN as i32, 0);
-    assert_eq!(u8::try_from(300_u16), Err(u8::try_from(300_u16).unwrap_err()));
+    assert!(u8::try_from(300_u16).is_err());
     assert_eq!(u32::from(255_u8), 255);
 }
 ```

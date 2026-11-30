@@ -1,6 +1,6 @@
 # Rust Programming Language — Exam Study Notes
 
-An independent, college-level companion to the Rust 2024 edition of [The Rust Programming Language](https://doc.rust-lang.org/stable/book/) by Steve Klabnik, Carol Nichols, Chris Krycho, and the Rust Community. It follows all 21 numbered chapters and seven appendix topics. Chapter 2 is a tutorial; the notes group its steps into three learning sections. The reference edition describes Rust 1.98.0 or later (verified November 30, 2026).
+An independent, college-level companion to the Rust 2024 edition of [The Rust Programming Language](https://doc.rust-lang.org/stable/book/) by Steve Klabnik, Carol Nichols, Chris Krycho, and the Rust Community. It follows all 21 numbered chapters and seven original appendix topics, with eleven optional bonus chapters on historical material. Chapter 2 is a tutorial; the notes group its steps into three learning sections. The reference edition describes Rust 1.98.0 or later (verified November 30, 2026).
 
 **Read online:** [GitHub Pages](https://reverse-distill-computer-textbooks.github.io/rust_programming_language/) once Pages is enabled, or open the Markdown files directly.
 
@@ -36,6 +36,24 @@ An independent, college-level companion to the Rust 2024 edition of [The Rust Pr
 - [20. Advanced Features](chapters/chapter-20.md)
 - [21. Final Project: Building a Multithreaded Web Server](chapters/chapter-21.md)
 - [Appendix — Reference and tools](chapters/appendix.md)
+
+## Historical bonus chapters
+
+These optional chapters restore substantive topics from the first and second online editions that no longer have dedicated coverage in the current Book, plus a legacy-syntax migration guide. They use modern Rust 2024 examples unless marked historical. Each ends with the edition or revision that removed the material, the documented or inferred rationale, and the modern alternatives (or an explicit statement that the feature still exists). Book editions and Rust language editions are distinguished throughout.
+
+- [Bonus 1. Constants, statics, and global state](chapters/bonus-01.md)
+- [Bonus 2. Type conversions, casts, coercions, and bit representation](chapters/bonus-02.md)
+- [Bonus 3. Attributes and conditional compilation](chapters/bonus-03.md)
+- [Bonus 4. The stack, heap, memory layout, and allocation costs](chapters/bonus-04.md)
+- [Bonus 5. Choosing your guarantees: ownership, sharing, and enforcement costs](chapters/bonus-05.md)
+- [Bonus 6. Foreign function interfaces and cross-language interoperability](chapters/bonus-06.md)
+- [Bonus 7. Borrow, AsRef, and generic borrowed interfaces](chapters/bonus-07.md)
+- [Bonus 8. Rust without the standard library: bare-metal and embedded systems](chapters/bonus-08.md)
+- [Bonus 9. Advanced lifetimes: subtyping, bounds, and trait objects](chapters/bonus-09.md)
+- [Bonus 10. Writing API documentation with rustdoc and doctests](chapters/bonus-10.md)
+- [Bonus 11. Reading legacy Rust: retired syntax and migration](chapters/bonus-11.md)
+
+See [historical edition comparison and coverage](HISTORY.md) for the selection method, source links, and limitations.
 
 ## Local preview
 

@@ -17,6 +17,7 @@ def main():
     args = parser.parse_args()
     paths = [ROOT / "chapters" / f"chapter-{n:02}.md" for n in range(1, 22)]
     paths.append(ROOT / "chapters" / "appendix.md")
+    paths.extend(ROOT / "chapters" / f"bonus-{n:02}.md" for n in range(1, 12))
     failures, examples = [], []
     for i, path in enumerate(paths):
         if not path.is_file():
@@ -30,6 +31,17 @@ def main():
                 failures.append(f"{path.name}: wrong section headings {headings}")
             if "## Exam practice and answers" not in text:
                 failures.append(f"{path.name}: missing practice")
+        if path.name.startswith("bonus-"):
+            for required in (
+                "## Exam practice and answers",
+                "## Why this material disappeared from the latest edition",
+                "**Which edition removed it?**",
+                "**Why was it removed?**",
+                "**What replaced it?**",
+                "**Sources:**",
+            ):
+                if required not in text:
+                    failures.append(f"{path.name}: missing {required}")
         for img in re.findall(r"!\[[^\]]*\]\(([^)]+)\)", text):
             if not (path.parent / img).is_file():
                 failures.append(f"{path.name}: broken image {img}")

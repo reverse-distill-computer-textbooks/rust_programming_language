@@ -6,7 +6,7 @@ An independent, college-level companion to the Rust 2024 edition of [The Rust Pr
 
 ## Study method
 
-1. Read each section and explain the underlying invariant.
+1. Read each section and explain the underlying invariant. The **Why this feature exists**, **When to use it**, and **How Rust compares with earlier languages** subsections explain design rationale, practical selection criteria, trade-offs, and historical precedents.
 2. Predict the output of the example before compiling it.
 3. Modify code to deliberately violate the concept; interpret the diagnostic.
 4. Answer the exam questions without looking at the solutions.

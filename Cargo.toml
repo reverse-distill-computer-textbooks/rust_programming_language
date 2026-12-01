@@ -1,0 +1,13 @@
+[package]
+name = "rust_programming_language"
+version = "0.1.0"
+edition = "2024"
+description = "Interactive study notes and executable Rust examples for The Rust Programming Language (2018, 2021, and 2024 editions)"
+
+[lib]
+name = "trpl_notes"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gen_site_data"
+path = "src/bin/gen_site_data.rs"

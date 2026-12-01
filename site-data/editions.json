@@ -1,0 +1,47 @@
+{
+  "editions": [
+    {
+      "n": "2018",
+      "year": 2019,
+      "label": "1st Print (Rust 2018)",
+      "nickname": "Module System & NLL Baseline",
+      "tagline": "No Starch Press print edition updated for Rust 2018: uniform module paths, non-lexical lifetimes (NLL), and the original Ch. 1–20 order.",
+      "added": [
+        { "text": "Non-Lexical Lifetimes (NLL): borrows end at last use rather than lexical block end", "ids": ["references_borrowing"] },
+        { "text": "Simplified module path rules (no extern crate needed; crate:: paths)", "ids": ["packages_crates_modules"] },
+        { "text": "Ch. 17 covers OOP / trait objects; Ch. 20 builds the multithreaded web server", "ids": ["trait_objects_dyn", "multithreaded_web_server"] }
+      ],
+      "removed": []
+    },
+    {
+      "n": "2021",
+      "year": 2022,
+      "label": "2nd Edition (Rust 2021)",
+      "nickname": "Disjoint Captures & Prelude Upgrades",
+      "tagline": "No Starch Press 2nd edition (Dec 2022): updates examples to Rust 2021 with disjoint closure field capture, TryFrom/TryInto in prelude, and array IntoIterator.",
+      "added": [
+        { "text": "Disjoint closure capture: closures capture individual struct fields instead of whole structs", "ids": ["closures_and_captures"] },
+        { "text": "TryFrom, TryInto, and FromIterator added to the standard prelude", "ids": ["collections_vec_string_map", "iterators_zero_cost"] },
+        { "text": "Cargo feature resolver v2 and panic! format-string consistency", "ids": ["cargo_and_tooling", "error_handling"] }
+      ],
+      "removed": [
+        { "text": "Whole-struct over-borrowing in closures reading a single field", "ids": ["closures_and_captures"] }
+      ]
+    },
+    {
+      "n": "2024",
+      "year": 2025,
+      "label": "3rd Edition Official (Rust 2024)",
+      "nickname": "Async, Pin, Streams & RPIT Capture",
+      "tagline": "Official online 3rd edition (Rust 2024): introduces a full new Chapter 17 on Async/Await, Pin, Futures, and Streams, plus let-else and 2024 lifetime rules.",
+      "added": [
+        { "text": "New Chapter 17: Async/Await, Futures, Streams, Pin, and cooperative multitasking vs threads", "ids": ["async_futures_pin"] },
+        { "text": "RPIT (impl Trait return) captures all in-scope lifetimes by default unless filtered with use<..>", "ids": ["traits_and_dispatch"] },
+        { "text": "Concise let ... else refutable binding pattern in Chapter 6 and unsafe extern rules in Ch. 20", "ids": ["enums_pattern_matching", "unsafe_rust_ffi"] }
+      ],
+      "removed": [
+        { "text": "Legacy Chapter 17–20 numbering shifted by +1 (now Ch. 18–21)", "ids": ["rust_editions_comparison"] }
+      ]
+    }
+  ]
+}

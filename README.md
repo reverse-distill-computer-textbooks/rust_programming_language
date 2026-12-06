@@ -2,7 +2,7 @@
 
 An independent, college-level companion to the Rust 2024 edition of [The Rust Programming Language](https://doc.rust-lang.org/stable/book/) by Steve Klabnik, Carol Nichols, Chris Krycho, and the Rust Community. It follows all 21 numbered chapters and seven original appendix topics, with eleven optional bonus chapters on historical material. Chapter 2 is a tutorial; the notes group its steps into three learning sections. The reference edition describes Rust 1.98.0 or later (verified November 30, 2026).
 
-**Read online:** [GitHub Pages](https://reverse-distill-computer-textbooks.github.io/rust_programming_language/) once Pages is enabled, or open the Markdown files directly.
+**Read online:** [GitHub Pages](https://reverse-distill-computer-textbooks.github.io/rust_programming_language/) or open the Markdown files directly.
 
 ## Study method
 
